@@ -30,12 +30,14 @@ sites:
     maxResponseTime: 10000
     __dangerous__body_down_if_text_missing: '"status":"ok"'
 
-  # The backend's RIOT_API_KEY is valid
-  - name: Riot API
-    slug: api-riot
-    url: https://relaxingame.app/api/status.php?check=riot
-    maxResponseTime: 10000
-    __dangerous__body_down_if_text_missing: '"status":"ok"'
+  # Valorant (Riot API and Match sync): paused while Valorant is "Soon" (not open,
+  # no Riot key yet). The status page shows them in grey as "Soon". To turn them
+  # back on, uncomment these two blocks (same slugs, so the old history stays).
+  # - name: Riot API
+  #   slug: api-riot
+  #   url: https://relaxingame.app/api/status.php?check=riot
+  #   maxResponseTime: 10000
+  #   __dangerous__body_down_if_text_missing: '"status":"ok"'
 
   # User sign-in (Supabase Auth)
   - name: Sign in
@@ -44,12 +46,11 @@ sites:
     maxResponseTime: 10000
     __dangerous__body_down_if_text_missing: '"status":"ok"'
 
-  # The scheduler keeps syncing matches and the queue isn't stuck
-  - name: Match sync
-    slug: sync
-    url: https://relaxingame.app/api/status.php?check=sync
-    maxResponseTime: 10000
-    __dangerous__body_down_if_text_missing: '"status":"ok"'
+  # - name: Match sync
+  #   slug: sync
+  #   url: https://relaxingame.app/api/status.php?check=sync
+  #   maxResponseTime: 10000
+  #   __dangerous__body_down_if_text_missing: '"status":"ok"'
 
   # The Claude API key is valid (no tokens spent)
   - name: AI Coach
