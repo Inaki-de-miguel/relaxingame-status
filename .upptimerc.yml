@@ -58,6 +58,22 @@ sites:
     maxResponseTime: 10000
     __dangerous__body_down_if_text_missing: '"status":"ok"'
 
+  # Brawl Stars: the Supercell API answered the battle collector's last round.
+  # While Supercell itself is in maintenance this stays "ok" (not our outage);
+  # the site and the status page show that maintenance in blue.
+  - name: Supercell API
+    slug: bs-api
+    url: https://relaxingame.app/api/status.php?check=supercell
+    maxResponseTime: 10000
+    __dangerous__body_down_if_text_missing: '"status":"ok"'
+
+  # Brawl Stars: the battle collector runs every 5 minutes
+  - name: Battle collector
+    slug: bs-sync
+    url: https://relaxingame.app/api/status.php?check=bs-sync
+    maxResponseTime: 10000
+    __dangerous__body_down_if_text_missing: '"status":"ok"'
+
 # Assign every downtime issue to you
 assignees:
   - Inaki-de-miguel
