@@ -1,7 +1,7 @@
 url: https://relaxingame.app/api/status.php?check=supercell
-status: down
-code: 503
-responseTime: 164
-lastUpdated: 2026-12-27T11:16:03.731Z
+status: up
+code: 200
+responseTime: 285
+lastUpdated: 2026-12-27T17:24:29.757Z
 startTime: 2026-12-16T07:14:19.507Z
 generator: Upptime <https://github.com/upptime/upptime>
